@@ -1,7 +1,7 @@
-import { Box } from "@mui/material"
+import { Box } from "@mui/material";
 import MyVersionComponentContainer from "../../components/MyVersionComponent/MyVersionComponentContainer";
 
-const MyVersionPage:React.FC = () => {
+const MyVersionPage: React.FC = () => {
   return (
     <Box
       sx={{
@@ -10,12 +10,12 @@ const MyVersionPage:React.FC = () => {
         alignItems: "center",
         height: "100vh",
         width: "100vw",
-        backgroundColor: "#F2ACBF",
+        backgroundColor: "rgb(46, 91, 163)",
       }}
     >
       <MyVersionComponentContainer />
     </Box>
   );
-}
+};
 
-export default MyVersionPage
+export default MyVersionPage;

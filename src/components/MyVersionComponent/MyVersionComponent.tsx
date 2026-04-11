@@ -311,7 +311,7 @@ const MyVersionComponent: React.FC<Props> = ({
               textTransform: "none",
               boxShadow: "0 10px 20px rgba(71,135,233,0.25)",
               "&:hover": {
-                backgroundColor: "rgb(60,120,215)",
+                backgroundColor: "rgb(45, 100, 190)",
               },
             }}
           >
@@ -322,18 +322,18 @@ const MyVersionComponent: React.FC<Props> = ({
             sx={{
               flex: 1,
               height: "3rem",
-              backgroundColor: "rgba(240, 37, 37, 1)",
+              backgroundColor: "#6B7280",
               color: "#fff",
               borderRadius: "8px",
               fontSize: "14px",
               fontWeight: 600,
               textTransform: "none",
               "&:hover": {
-                backgroundColor: "rgba(220,30,30,1)",
+                backgroundColor: "#374151",
               },
             }}
           >
-            Wishlist
+            Add to wishlist
           </Button>
         </Box>
       </Box>
